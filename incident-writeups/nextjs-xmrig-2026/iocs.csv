@@ -1,0 +1,35 @@
+indicator,type,confidence,notes
+185.132.53.0/24,subnet,high,LAIN-controlled /24 on AS211507; mining-as-a-service proxies
+185.132.53.73,ipv4,high,XMRig stratum-over-TLS mining pool endpoint (port 443)
+185.132.53.4,ipv4,high,Confirmed active proxy (port 443 census)
+185.132.53.5,ipv4,high,Confirmed active proxy (port 443 census)
+185.132.53.6,ipv4,high,Confirmed active proxy (port 443 census)
+185.132.53.7,ipv4,high,Confirmed active proxy (port 443 census)
+185.132.53.8,ipv4,high,Confirmed active proxy (port 443 census)
+185.132.53.10,ipv4,high,Confirmed active proxy (port 443 census)
+185.132.53.12,ipv4,high,Confirmed active proxy (port 443 census)
+185.132.53.13,ipv4,high,Confirmed active proxy (port 443 census)
+185.132.53.18,ipv4,high,Confirmed active proxy (port 443 census)
+185.132.53.19,ipv4,high,Confirmed active proxy (port 443 census)
+185.132.53.21,ipv4,high,Confirmed active proxy (port 443 census)
+185.132.53.23,ipv4,high,Confirmed active proxy (port 443 census)
+185.132.53.25,ipv4,high,Confirmed active proxy (port 443 census)
+185.132.53.35,ipv4,high,Confirmed active proxy (port 443 census)
+185.132.53.38,ipv4,high,Confirmed active proxy (port 443 census)
+185.132.53.39,ipv4,high,Confirmed active proxy (port 443 census)
+185.132.53.40,ipv4,high,Confirmed active proxy (port 443 census)
+185.132.53.43,ipv4,high,Confirmed active proxy (port 443 census)
+185.132.53.52,ipv4,high,Confirmed active proxy (port 443 census)
+185.132.53.55,ipv4,high,Confirmed active proxy (port 443 census)
+147.45.41.25,ipv4,medium,Stage-1 dropper bootstrap/loader server (variant 1)
+172.245.159.216,ipv4,medium,Stage-1 dropper bootstrap/loader server (variant 2)
+AS211507,asn,high,Recently registered single-/24 abuse-tolerant hosting (netname LAIN)
+aluy.net,domain,medium,Operator-controlled abuse-mailbox domain
+*.al.uy,domain-pattern,medium,Wildcard PTR scheme used by the operator
+b20f39fc00d242e706b6c30367ad811c676e0575050a4ec2f30104b696944b49,sha256,high,XMRig miner (cpu-logind; stripped; statically linked)
+fd11982f252c060a1372e81d5be57589647052b56281a5c54975ca22164f7726,sha256,high,XMRig variant (systemd-logind; older)
+96fc528ca5e7d1c2b3add5e31b8797cb126f704976c8fbeaecdbf0aa4309ad46,sha256,high,XMRig variant (npm_update; disguised name)
+bdb1991d4c6577c48379d9761a47728211eb6d156e8561fe02091ef9eb01510e,sha256,high,UPX-packed dropper (7x /tmp/* renames; exact size 3265176 bytes)
+c746d5445679e29ea09a8ae5bdc7fbbbf3720c44,buildid,high,XMRig binary GNU BuildID
+NEuFOFA22222k,mining-worker,medium,NiceHash worker label (campaign-correlation key)
+3333;4444;5555;7777;14444;8080,stratum-ports,low,Mining stratum port set; no app container should egress to these

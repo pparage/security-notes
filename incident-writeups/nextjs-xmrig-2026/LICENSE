@@ -1,0 +1,27 @@
+# Licensing for this incident write-up
+
+This directory mixes prose and data under two different licenses.
+
+## Prose — CC BY 4.0
+
+`README.md`, `INCIDENT-REPORT.md`, and `IOCS.md` are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+You are free to share and adapt the material for any purpose, including
+commercially, provided you give appropriate credit.
+
+Full text: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary:   https://creativecommons.org/licenses/by/4.0/
+
+Attribution: "ObsidianCorps — Next.js XMRig incident write-up"
+
+## Data — CC0 1.0 (public domain)
+
+The machine-readable indicator files `iocs.csv` and `iocs.json` are released
+under the Creative Commons CC0 1.0 Universal Public Domain Dedication. To the
+extent possible under law, the author has waived all copyright and related
+rights. You may ingest them into blocklists, SIEMs, and threat-intel platforms
+freely and without attribution.
+
+Full text: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+Summary:   https://creativecommons.org/publicdomain/zero/1.0/

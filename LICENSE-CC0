@@ -1,0 +1,18 @@
+CC0 1.0 Universal — Public Domain Dedication
+
+This dedication applies to the machine-readable indicator data files in this
+repository — specifically incident-writeups/nextjs-xmrig-2026/iocs.csv and
+iocs.json.
+
+The person who associated a work with this deed has dedicated the work to the
+public domain by waiving all of his or her rights to the work worldwide under
+copyright law, including all related and neighboring rights, to the extent
+allowed by law.
+
+You can copy, modify, distribute and perform the work, even for commercial
+purposes, all without asking permission. In particular, you may ingest these
+indicators into blocklists, SIEM rules, and threat-intelligence platforms
+freely and without attribution.
+
+Full legal code: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+Human-readable summary: https://creativecommons.org/publicdomain/zero/1.0/
